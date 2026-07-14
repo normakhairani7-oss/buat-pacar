@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Sayang</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background-color: #ffe5ec;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+
+    .container {
+      position: relative;
+      width: 100%;
+      max-width: 400px;
+      height: 85vh;
+      background: white;
+      border-radius: 25px;
+      box-shadow: 0 10px 30px rgba(244, 143, 177, 0.3);
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .slide {
+      display: none;
+      width: 100%;
+      height: 100%;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      animation: fadeEffect 0.6s ease-in-out;
+    }
+
+    .slide.active {
+      display: flex;
+    }
+
+    @keyframes fadeEffect {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .profile-pic {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 5px solid #ffb3c6;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: #ff4d6d;
+      font-size: 24px;
+      margin: 10px 0;
+    }
+
+    h2 {
+      color: #ff758f;
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: #555;
+      font-size: 14px;
+      line-height: 1.6;
+      background: #fff0f3;
+      padding: 15px;
+      border-radius: 15px;
+      border-left: 4px solid #ff758f;
+      text-align: left;
+    }
+
+    .btn {
+      background-color: #ff4d6d;
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      font-size: 15px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 20px;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(255, 77, 109, 0.4);
+    }
+
+    .btn:hover {
+      background-color: #ff758f;
+      transform: translateY(-2px);
+    }
+
+    .claim-btn {
+      background-color: #4caf50;
+      box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+      text-decoration: none;
+      display: inline-block;
+      text-align: center;
+    }
+
+    .claim-btn:hover {
+      background-color: #45a049;
+    }
+    
+    .progress-bar {
+      font-size: 12px;
+      color: #ff758f;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    
+    <div class="slide active" id="slide1">
+      <img src="https://i.postimg.cc/FHCnZZF2/IMG-20260709-WA0015.jpg" alt="Foto Cantik" class="profile-pic">
+      <h1>Happy 16th Birthday! 💖</h1>
+      <p style="text-align: center; border: none; background: none; padding: 0;">
+        Spesial buat pacarku yang paling cantik. Pake earphone kamu dulu ya, terus klik tombol di bawah...
+      </p>
+      <button class="btn" onclick="nextSlide(1)">Mulai Cerita Kita 💌</button>
+      <div class="progress-bar">Halaman 1 dari 7</div>
+    </div>
+
+    <div class="slide" id="slide2">
+      <h2>Meskipun Jauh... ✈️</h2>
+      <p>
+        "Selamat ulang tahun yang ke-16, sayang! Walaupun sekarang kita harus LDR-an dulu dan cuma bisa ketemu lewat layar HP, rasa sayang aku ke kamu gak berkurang sama sekali. Jarak gak akan pernah bisa ngubah perasaan aku ke kamu."
+      </p>
+      <button class="btn" onclick="nextSlide(2)">Lanjut ➡️</button>
+      <div class="progress-bar">Halaman 2 dari 7</div>
+    </div>
+
+    <div class="slide" id="slide3">
+      <h2>Terima Kasih, Sayang ✨</h2>
+      <p>
+        "Makasih ya udah hadir di hidup aku. Makasih udah selalu sabar menghadapi aku, selalu nemenin hari-hari aku, dan jadi penyemangat nomor satu walaupun kita terpisah jarak. Kamu itu berharga banget buat aku."
+      </p>
+      <button class="btn" onclick="nextSlide(3)">Lanjut ➡️</button>
+      <div class="progress-bar">Halaman 3 dari 7</div>
+    </div>
+
+    <div class="slide" id="slide4">
+      <h2>Doa Aku Buat Kamu 🤲</h2>
+      <p>
+        "Di umur yang ke-16 ini, aku doain semoga kamu selalu sehat, makin pintar, dan semua cita-cita kamu bisa tercapai. Aku mau kamu selalu bahagia terus setiap hari, dan semoga hubungan kita bisa langgeng sampai kita ketemu nanti."
+      </p>
+      <button class="btn" onclick="nextSlide(4)">Lanjut ➡️</button>
+      <div class="progress-bar">Halaman 4 dari 7</div>
+    </div>
+
+    <div class="slide" id="slide5">
+      <h2>Janji Aku Ke Kamu 🤝</h2>
+      <p>
+        "Aku bakal tetap di sini buat kamu, jagain hati aku cuma buat kamu. Jadi jangan pernah ngerasa sendiri ya, sayang? Di sini selalu ada aku yang bakal dukung dan sayang sama kamu dalam keadaan apa pun."
+      </p>
+      <button class="btn" onclick="nextSlide(5)">Lihat Kejutan ➡️</button>
+      <div class="progress-bar">Halaman 5 dari 7</div>
+    </div>
+
+    <div class="slide" id="slide6">
+      <h1 style="font-size: 50px; margin: 0;">🎂</h1>
+      <h2>Make a Wish... 💫</h2>
+      <p style="text-align: center; border: none; background: none; padding: 0;">
+        Sebelum lihat kado terakhir, pejamkan mata kamu dulu, buat satu permohonan di dalam hati, lalu klik tombol di bawah buat tiup lilinnya!
+      </p>
+      <button class="btn" onclick="nextSlide(6)">Tiup Lilin! 🕯️</button>
+      <div class="progress-bar">Halaman 6 dari 7</div>
+    </div>
+
+    <div class="slide" id="slide7">
+      <h1 style="font-size: 50px; margin: 0;">🎁</h1>
+      <h2>Hadiah Kecil Buat Kamu</h2>
+      <p style="text-align: center; border: none; background: none; padding: 0;">
+        "Karena jarak, aku belum bisa kasih kado fisik langsung ke tangan kamu. Sebagai gantinya, ini ada sedikit uang jajan dari aku buat kamu beli apa aja yang kamu suka hari ini. Semoga bermanfaat ya sayang, I love you!"
+      </p>
+      <a href="https://link.dana.id/danakaget?c=sv6kgyhcq&r=eYs7PS&orderId=20260522101214575415010300166140979843326" target="_blank" class="btn claim-btn">
+        Klaim Hadiah Jajan Rp200.000 💸
+      </a>
+      <div class="progress-bar">Halaman 7 dari 7</div>
+    </div>
+
+    <audio id="backsound" loop>
+      <source src="https://archive.org/download/fave2/Ed%20Sheeran%20-%20Perfect.mp3" type="audio/mpeg">
+    </audio>
+
+  </div>
+
+  <script>
+    // Fungsi untuk memindahkan slide dan memutar lagu
+    function nextSlide(current) {
+      if (current === 1) {
+        var lagu = document.getElementById("backsound");
+        lagu.play().catch(function(error) {
+          console.log("Musik tertunda karena interaksi browser:", error);
+        });
+      }
+      
+      document.getElementById("slide" + current).classList.remove("active");
+      
+      var next = current + 1;
+      var nextElement = document.getElementById("slide" + next);
+      if (nextElement) {
+        nextElement.classList.add("active");
+      }
+    }
+
+    // Fungsi tambahan jaga-jaga kalau dipanggil dari elemen lama agar tidak terjadi error "bukaKado is not defined"
+    function bukaKado() {
+      nextSlide(6);
+    }
+  </script>
+</body>
+</html>
